@@ -1,27 +1,21 @@
-TO DO 
+# Dnevnik sastajanja
+| Sastanak | Datum | Prisustvovali | Teme | Donešene odluke |
+|---------|--------|---------------|------|-----------------|
+| 1. | 09.10.2025. | Razvojni tim | ime tima, podjela uloga, tema projekta | ime tima, tema projekta |
+| 2. | 15.10.2025. | Razvojni tim | odabir tehnologija, podjela uloga | tehnolgoije odabrane, uloge podijeljene |
+| 3. | 21.10.2025. | Razvojni tim | funkcionalni i nefunkcionalni zahtjevi, dionici | funkcionalni i nefunkcionalni zahtjevi, dionici |
 
-#Dnevnik sastajanja
-_**Kontinuirano osvježavanje**_
-
-U ovom dijelu potrebno je redovito osvježavati dnevnik sastajanja/tjedni izvještaj aktivnosti prema predlošku.
-Cilj predstaviti kratki opis ključnih sastanaka, **donesenih odluka **i zaduženja s tjednih sastanaka.
-1. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
-* Teme sastanka:
-> * opis prve teme npr.
->> * LOŠE dogovor načina komunikacije 
->> * BOLJE uspostavljena Discord grupa svih članova  i demonstratora
-> * opis druge teme
-> * poveznica na issue (kratki link npr. #22 vidi [link](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/autolinked-references-and-urls)
-2. sastanak
-* Datum: u ovom formatu: 15. listopada 2021.
-* Prisustvovali: I.Prezime, I.Prezime
-* Teme sastanka:
-> * opis prve teme
-> * opis druge teme
 
 # Plan rada
+
+| Tjedan | Plan | Angažirani članovi tima |
+|---------|-----|-------------------------|
+| 1. | Formiranje timova | / |
+| 2. | Odabir teme i imena tima te podjela uloga. | Razvojni tim |
+| 3. | Podjela uloga i odabir tehnologija. | Razvojni tim |
+| 4. | Definiranje funkcionalnih i nefunkcionalnih zahtjeva te dionika. | Razvojni tim |
+| 5. | Kreiranje login i početne stranice
+
 > Tablični/Gantt/Kanban prikaz 
 > * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
 > * Uključuje akronime angažiranih članova tima
