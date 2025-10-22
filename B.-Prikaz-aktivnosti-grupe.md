@@ -14,12 +14,8 @@
 | 2. | Odabir teme i imena tima te podjela uloga. | Razvojni tim |
 | 3. | Podjela uloga i odabir tehnologija. | Razvojni tim |
 | 4. | Definiranje funkcionalnih i nefunkcionalnih zahtjeva te dionika. | Razvojni tim |
-| 5. | Kreiranje login i početne stranice
+| 5. | Kreiranje login i početne stranice. Specifikacija zahtjeva sustava. Kreiranje kostura backenda. | Razvojni tim |
 
-> Tablični/Gantt/Kanban prikaz 
-> * Prikaz vremenskog plana rada ključnih aktivnosti (tjedna granulacija)
-> * Uključuje akronime angažiranih članova tima
-> TODO: primjer
 
 # Tablica aktivnosti
 
