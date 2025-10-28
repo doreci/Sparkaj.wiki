@@ -1,6 +1,6 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
-|  0.1 | Napravljen predložak  | Dorian | 09.10.2025 |
+|  0.1 | Napravljen predložak  | D. Ceci | 09.10.2025 |
 |  0.2 | Dodan opis projekta                      | Razvojni tim        | 15.10.2025.            |
 |  0.3    |  Dodani funkcionalni i nefunkcionalni zahtjevi te dionici                     | Razvojni tim        |  21.10.2025.          |
 | 0.4 | Ažuriran prikaz aktivnosti grupe | Razvojni tim | 22.10.2025. |
