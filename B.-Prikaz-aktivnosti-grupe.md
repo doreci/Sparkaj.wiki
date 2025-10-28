@@ -4,7 +4,7 @@
 | 1. | 09.10.2025. | Razvojni tim | ime tima, podjela uloga, tema projekta | ime tima, tema projekta |
 | 2. | 15.10.2025. | Razvojni tim | odabir tehnologija, podjela uloga | tehnolgoije odabrane, uloge podijeljene |
 | 3. | 21.10.2025. | Razvojni tim | funkcionalni i nefunkcionalni zahtjevi, dionici | funkcionalni i nefunkcionalni zahtjevi, dionici |
-| 4. | 28.10.2025. | Razvojni tim | 
+| 4. | 28.10.2025. | Razvojni tim | zadavanje issuea članovima razvojnog tima, UML dijagrami | zadani issuei |
 
 # Plan rada
 
@@ -15,6 +15,7 @@
 | 3. | Podjela uloga i odabir tehnologija. | Razvojni tim |
 | 4. | Definiranje funkcionalnih i nefunkcionalnih zahtjeva te dionika. | Razvojni tim |
 | 5. | Kreiranje login i početne stranice. Specifikacija zahtjeva sustava. Kreiranje kostura backenda. | Razvojni tim |
+| 6. | Kreiranje UML dijgrama, definiranje arhitekture sustava. Dovršavanje login i početne stranice te backenda. | Razvojni tim |
 
 
 # Tablica aktivnosti
