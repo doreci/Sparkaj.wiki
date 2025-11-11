@@ -5,6 +5,8 @@
 | 2. | 15.10.2025. | Razvojni tim | odabir tehnologija, podjela uloga | tehnolgoije odabrane, uloge podijeljene |
 | 3. | 21.10.2025. | Razvojni tim | funkcionalni i nefunkcionalni zahtjevi, dionici | funkcionalni i nefunkcionalni zahtjevi, dionici |
 | 4. | 28.10.2025. | Razvojni tim | zadavanje issuea članovima razvojnog tima, UML dijagrami | zadani issuei |
+| 5. | 4.11.2025.  | Razvojni tim | komentiranje homepagea i login pagea, planiranje dodatne funkcionalnosti | određena dodatna funkcionalnost |
+| 6. | 11.11.2025. | Razvojni tim | planiranje zavšetka projekta za prvu predaju i deployment aplikacije | dovršiti projekt |
 
 # Plan rada
 
@@ -16,6 +18,7 @@
 | 4. | Definiranje funkcionalnih i nefunkcionalnih zahtjeva te dionika. | Razvojni tim |
 | 5. | Kreiranje login i početne stranice. Specifikacija zahtjeva sustava. Kreiranje kostura backenda. | Razvojni tim |
 | 6. | Kreiranje UML dijgrama, definiranje arhitekture sustava. Dovršavanje login i početne stranice te backenda. | Razvojni tim |
+| 7. | Dovršavanje stranice za uređivanje profila. Spajanje baze i stvaranje triggera. Dokumentiranje arhitekture. | Razvojni tim |
 
 
 # Tablica aktivnosti
