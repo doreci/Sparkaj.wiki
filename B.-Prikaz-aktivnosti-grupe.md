@@ -8,6 +8,7 @@
 | 5. | 4.11.2025.  | Razvojni tim | komentiranje homepagea i login pagea, planiranje dodatne funkcionalnosti | određena dodatna funkcionalnost |
 | 6. | 11.11.2025. | Razvojni tim | planiranje zavšetka projekta za prvu predaju i deployment aplikacije | dovršiti projekt |
 | 7. | 11.11.2025. | Razvojni tim | (online sastanak) dovršavanje zadataka potrebnih za prvu predaju | implementirana dodana funckionalnost |
+| 8. | 12.11.2025. | Razvojni tim | (online sastanak) kreiranje baze i dovršavanje dokumentacije | imlementiranje aplikacije |
 
 # Plan rada
 
