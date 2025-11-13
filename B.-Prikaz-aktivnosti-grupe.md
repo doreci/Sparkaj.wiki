@@ -5,10 +5,11 @@
 | 2. | 15.10.2025. | Razvojni tim | odabir tehnologija, podjela uloga | tehnolgoije odabrane, uloge podijeljene |
 | 3. | 21.10.2025. | Razvojni tim | funkcionalni i nefunkcionalni zahtjevi, dionici | funkcionalni i nefunkcionalni zahtjevi, dionici |
 | 4. | 28.10.2025. | Razvojni tim | zadavanje issuea članovima razvojnog tima, UML dijagrami | zadani issuei |
-| 5. | 4.11.2025.  | Razvojni tim | komentiranje homepagea i login pagea, planiranje dodatne funkcionalnosti | određena dodatna funkcionalnost |
-| 6. | 11.11.2025. | Razvojni tim | planiranje zavšetka projekta za prvu predaju i deployment aplikacije | dovršiti projekt |
-| 7. | 11.11.2025. | Razvojni tim | (online sastanak) dovršavanje zadataka potrebnih za prvu predaju | implementirana dodana funckionalnost |
-| 8. | 12.11.2025. | Razvojni tim | (online sastanak) kreiranje baze i dovršavanje dokumentacije | imlementiranje aplikacije |
+| 5.|29.10.2025. | Razvojni tim | (online sastanak) kreiranje UML dijagrama (sekvencijski i obrazac uporabe) | izgled homepagea i logina |
+| 6. | 4.11.2025.  | Razvojni tim | komentiranje homepagea i login pagea, planiranje dodatne funkcionalnosti | određena dodatna funkcionalnost |
+| 7. | 11.11.2025. | Razvojni tim | planiranje zavšetka projekta za prvu predaju i deployment aplikacije | dovršiti projekt |
+| 8. | 11.11.2025. | Razvojni tim | (online sastanak) dovršavanje zadataka potrebnih za prvu predaju | implementirana dodana funckionalnost |
+| 9. | 12.11.2025. | Razvojni tim | (online sastanak) kreiranje baze i dovršavanje dokumentacije | imlementiranje aplikacije |
 
 # Plan rada
 
