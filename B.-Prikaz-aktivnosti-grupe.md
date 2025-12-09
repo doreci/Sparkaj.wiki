@@ -10,6 +10,7 @@
 | 7. | 11.11.2025. | Razvojni tim | planiranje zavšetka projekta za prvu predaju i deployment aplikacije | dovršiti projekt |
 | 8. | 11.11.2025. | Razvojni tim | (online sastanak) dovršavanje zadataka potrebnih za prvu predaju | implementirana dodana funckionalnost |
 | 9. | 12.11.2025. | Razvojni tim | (online sastanak) kreiranje baze i dovršavanje dokumentacije | imlementiranje aplikacije |
+| 10. | 9.12. 2025. | Razvojni tim | revizija dosadašnjeg napretka i planiranje daljnjeg razvoja aplikacije | spajanje backenda i implementiranje novih funkcionalnosti | 
 
 # Plan rada
 
@@ -22,6 +23,7 @@
 | 5. | Kreiranje login i početne stranice. Specifikacija zahtjeva sustava. Kreiranje kostura backenda. | Razvojni tim |
 | 6. | Kreiranje UML dijgrama, definiranje arhitekture sustava. Dovršavanje login i početne stranice te backenda. | Razvojni tim |
 | 7. | Dovršavanje stranice za uređivanje profila. Spajanje baze i stvaranje triggera. Dokumentiranje arhitekture. | Razvojni tim |
+| 8. | Ugradnja backenda i novih funkcionalnosti. | Razvojni tim |
 
 
 # Tablica aktivnosti
