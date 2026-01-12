@@ -7,3 +7,4 @@
 | 0.5 | Ažuriranje specifikacija zahtjeva sustava i prikaz UML dijagrama | T. Heckel, D.Ceci, L. Oslić | 29.10. 2025. |
 | 0.6 | Ažuriranje arhitekture sustava | Razvojni tim | 11.11.2025. |
 |0.7 | Ažuriranje tablica i dijagrama za bazu podataka | Razvojni tim | 12.11.2025. |
+|0.8| Popunjavanje 5. i 7. wikija (kreiranje UML dijagrama -komponenti i razmještaja) | T. Heckel, D.Ceci, L. Oslić  | 12.1.2026. | 
