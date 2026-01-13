@@ -12,7 +12,8 @@
 | 9. | 12.11.2025. | Razvojni tim | (online sastanak) kreiranje baze i dovršavanje dokumentacije | imlementiranje aplikacije |
 | 10. | 9.12. 2025. | Razvojni tim | revizija dosadašnjeg napretka i planiranje daljnjeg razvoja aplikacije | spajanje backenda i implementiranje novih funkcionalnosti | 
 | 11. | 16.12.2025. | Razvojni tim | planiranje spajanja frontenda i backenda, implementiranje uloga administratora i oglašivača | spajanje backenda i frontenda i implementiranje navedenih uloga |
-|12.| 12.1.2026. | Razvojni tim | (online sastanak) dogovor dovršavanja alpha verzije, uređivanje dokumentacije i izrada UML dijagrama | dovršavanje alpha verzije |
+| 12. | 12.1.2026. | Razvojni tim | (online sastanak) dogovor dovršavanja alpha verzije, uređivanje dokumentacije i izrada UML dijagrama | dovršavanje alpha verzije |
+| 13. | 13.1.2026. | Razvojni tim | dijeljenje zadaća članovima tima za dovršavanje alpha verzije | dodijeljene zadaće |
 
 # Plan rada
 
@@ -27,6 +28,7 @@
 | 7. | Dovršavanje stranice za uređivanje profila. Spajanje baze i stvaranje triggera. Dokumentiranje arhitekture. | Razvojni tim |
 | 8. | Ugradnja backenda i novih funkcionalnosti. | Razvojni tim |
 | 9. | Kompletno implementiranje uloge administratora. | Razvojni tim |
+| 10. | Dovršiti projekt i pokrenuti ispitivanje te dovršavanje dokumentacije. | Razvojni tim |
 
 
 # Tablica aktivnosti
