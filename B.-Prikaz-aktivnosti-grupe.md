@@ -14,6 +14,7 @@
 | 11. | 16.12.2025. | Razvojni tim | planiranje spajanja frontenda i backenda, implementiranje uloga administratora i oglašivača | spajanje backenda i frontenda i implementiranje navedenih uloga |
 | 12. | 12.1.2026. | Razvojni tim | (online sastanak) dogovor dovršavanja alpha verzije, uređivanje dokumentacije i izrada UML dijagrama | dovršavanje alpha verzije |
 | 13. | 13.1.2026. | Razvojni tim | dijeljenje zadaća članovima tima za dovršavanje alpha verzije | dodijeljene zadaće |
+| 14. | 14.1.2026. | Razvojni tim | Planiranje završnih detalja i planiranje ispitivanja. | Raspodjela zadaća članovima tima.
 
 # Plan rada
 
