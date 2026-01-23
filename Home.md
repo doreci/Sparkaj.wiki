@@ -8,6 +8,14 @@
 
 ##### Nastavnik: Vlado Sruk
 
+# Sparkaj Wiki
+
+1. [Uvod](Uvod)
+2. [Arhitektura](Arhitektura)
+3. [Backend](Backend)
+4. [Frontend](Frontend)
+5. [Sigurnost](Sigurnost)
+6. [Deploy](Deploy)
 
 
 
