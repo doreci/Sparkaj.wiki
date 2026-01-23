@@ -36,7 +36,7 @@
 
 # Tablica aktivnosti
 
-|Aktivnost | Uloženo vrijeme | | |
+|Aktivnost | Uloženo vrijeme | | | | |
 |----------------------|----------|-----------|----------|------|----|
 | Upravljanje projektom | T. Heckel ~ | K. Piškorić ~ | D. Ceci ~ 36h | 
 | Opis projektnog zadatka | Razvojni tim ~ 3h|
