@@ -58,7 +58,7 @@
 | Dnevnik sastajanja | T. Heckel ~ 2h|
 | Zaključak i budući rad | T. Heckel ~ 1h| D. Ceci ~ 1h |
 | Izrada aplikacije | Razvojni tim ~ 150h |
-| Izrada frontenda | K. Piškorić ~ | L. Klanac ~ 18h|
+| Izrada frontenda | K. Piškorić ~ | L. Klanac ~ 20h|
 | Izrada prezentacije | T. Heckel ~ 2h|
 
 
