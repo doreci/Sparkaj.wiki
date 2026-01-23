@@ -45,13 +45,13 @@
 | Dijagram obrazaca | D. Ceci ~ 4h | T. Heckel ~ 2h |
 | Sekvencijski dijagrami | D. Ceci ~ 2h| T. Heckel ~ 3h |
 | Opis ostalih zahtjeva | Ratvojni tim ~ 2h |
-| Arhitektura i dizajn sustava | T. Heckel ~ 2h | L. Oslić ~ |
+| Arhitektura i dizajn sustava | T. Heckel ~ 2h | L. Oslić ~ 1h |
 | Baza podataka | S. Oužecky ~ | M. Kovačev ~ |
 | Dijagram razreda | M. Kovačev ~ |
 | Dijagram stanja | T. Heckel ~ 3h | D. Ceci ~ 3h|
-| Dijagram aktivnosti | T. Heckel ~ 4h | D. Ceci ~ 3h | L. Oslić ~ |
+| Dijagram aktivnosti | T. Heckel ~ 4h | D. Ceci ~ 3h | L. Oslić ~ 3h |
 | Dijagram komponenti | D. Ceci ~ 1h |
-| Korištene tehnologije i alati | T. Heckel ~ 1h | L. Oslić ~ |
+| Korištene tehnologije i alati | T. Heckel ~ 1h | L. Oslić ~ 1h |
 | Ispitivanje programskog rješenja | D. Ceci ~ 4h | L. Klanac ~ 2h |
 | Dijagram razmještaja | T. Heckel ~ 1h| L. Oslić ~ | D. Ceci ~ 1h |
 | Upute za puštanje u pogon | D. Ceci ~ 1h |
