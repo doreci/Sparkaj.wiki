@@ -38,7 +38,7 @@
 
 |Aktivnost | Uloženo vrijeme | | |
 |----------------------|------------------|------------------|--------------------|
-|Upravljanje projektom | D. Ceci ~ 36h | | |
+|Upravljanje projektom | D. Ceci ~ 36h | 
 | Opis projektnog zadatka | Razvojni tim ~ 3h| | |
 * Funkcionalni zahtjevi
 * Opis pojedinih obrazaca
