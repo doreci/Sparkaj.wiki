@@ -37,33 +37,30 @@
 # Tablica aktivnosti
 
 |Aktivnost | Uloženo vrijeme | | |
-|----------------------|------------------|------------------|--------------------|
-|Upravljanje projektom | D. Ceci ~ 36h | 
-| Opis projektnog zadatka | Razvojni tim ~ 3h| | |
-* Funkcionalni zahtjevi
-* Opis pojedinih obrazaca
-* Dijagram obrazaca
-* Sekvencijski dijagrami
-* Opis ostalih zahtjeva
-* Arhitektura i dizajn sustava
-* Baza podataka
-* Dijagram razreda
-* Dijagram stanja
-* Dijagram aktivnosti
-* Dijagram komponenti
-* Korištene tehnologije i alati
-* Ispitivanje programskog rješenja
-* Dijagram razmještaja
-* Upute za puštanje u pogon
-* Dnevnik sastajanja
-* Zaključak i budući rad
-* Popis literature
-* Dodatne stavke kako ste podijelili
-* izradu aplikacije
-* npr. izrada početne stranice
-* izrada baze podataka
-* spajanje s bazom podataka
-* izrada prezentacije
+|----------------------|----------|-----------|----------|------|----|
+| Upravljanje projektom | T. Heckel ~ | K. Piškorić ~ | D. Ceci ~ 36h | 
+| Opis projektnog zadatka | Razvojni tim ~ 3h|
+| Funkcionalni zahtjevi | Razvojni tim ~ 4h |
+| Opis pojedinih obrazaca | Razvojni tim ~ 2h |
+| Dijagram obrazaca | D. Ceci ~ 3h |
+| Sekvencijski dijagrami | D. Ceci ~ 2h|
+| Opis ostalih zahtjeva | Ratvojni tim ~ 2h |
+| Arhitektura i dizajn sustava | T. Heckel ~ | L. Oslić ~ |
+| Baza podataka | S. Oužecky ~ | M. Kovačev ~ |
+| Dijagram razreda | M. Kovačev ~ |
+| Dijagram stanja | T. Heckel ~ | D. Ceci ~ 3h|
+| Dijagram aktivnosti | T. Heckel ~ | D. Ceci ~ | L. Oslić ~ |
+| Dijagram komponenti | D. Ceci ~ 1h |
+| Korištene tehnologije i alati | T. Heckel ~ | L. Oslić ~ |
+| Ispitivanje programskog rješenja | D. Ceci ~ 4h | L. Klanac ~ 2h |
+| Dijagram razmještaja | T. Heckel ~ | L. Oslić ~ | D. Ceci ~ 1h |
+| Upute za puštanje u pogon | D. Ceci ~ 1h |
+| Dnevnik sastajanja | T. Heckel ~ |
+| Zaključak i budući rad | T. Heckel ~ |
+| Popis literature | T. Heckel ~ |
+| Izradu aplikacije | Razvojni tim ~ |
+| Izrada frontenda | K. Piškorić ~ | L. Klanac ~ |
+| Izrada prezentacije | T. Heckel ~ |
 
 
 # Dijagram pregleda promjena 
