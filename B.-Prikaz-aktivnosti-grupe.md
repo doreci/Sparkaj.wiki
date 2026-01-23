@@ -39,7 +39,7 @@
 |Aktivnost | Uloženo vrijeme | | | | |
 |----------------------|----------|-----------|----------|------|----|
 | Upravljanje projektom | K. Piškorić ~ | D. Ceci ~ 36h | 
-| Opis projektnog zadatka | Razvojni tim ~ 3h|
+| Opis projektnog zadatka | Razvojni tim ~ 3h |
 | Funkcionalni zahtjevi | Razvojni tim ~ 6h |
 | Opis pojedinih obrazaca | Razvojni tim ~ 4h |
 | Dijagram obrazaca | D. Ceci ~ 4h | T. Heckel ~ 2h |
@@ -53,13 +53,14 @@
 | Dijagram komponenti | D. Ceci ~ 1h |
 | Korištene tehnologije i alati | T. Heckel ~ 1h | L. Oslić ~ 1h |
 | Ispitivanje programskog rješenja | D. Ceci ~ 4h | L. Klanac ~ 2h |
-| Dijagram razmještaja | T. Heckel ~ 1h| L. Oslić ~ | D. Ceci ~ 1h |
+| Dijagram razmještaja | T. Heckel ~ 1h| L. Oslić ~ 1h | D. Ceci ~ 1h |
 | Upute za puštanje u pogon | D. Ceci ~ 1h |
 | Dnevnik sastajanja | T. Heckel ~ 2h|
 | Zaključak i budući rad | T. Heckel ~ 1h| D. Ceci ~ 1h |
 | Izrada aplikacije | Razvojni tim ~ 150h |
-| Izrada frontenda | K. Piškorić ~ | L. Klanac ~ 20h|
-| Izrada prezentacije | T. Heckel ~ 2h|
+| Izrada frontenda | K. Piškorić ~ | L. Klanac ~ 20h |
+| Spajanje servisa | D. Ceci ~ 4h | L. Oslić ~ 4h |
+| Izrada prezentacije | T. Heckel ~ 2h |
 
 
 # Dijagram pregleda promjena 
