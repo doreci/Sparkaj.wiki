@@ -38,7 +38,7 @@
 
 |Aktivnost | Uloženo vrijeme | | | | |
 |----------------------|----------|-----------|----------|------|----|
-| Upravljanje projektom | K. Piškorić ~25h | D. Ceci ~ 36h | 
+| Upravljanje projektom | K. Piškorić ~ 25h | D. Ceci ~ 36h | 
 | Opis projektnog zadatka | Razvojni tim ~ 3h |
 | Funkcionalni zahtjevi | Razvojni tim ~ 6h |
 | Opis pojedinih obrazaca | Razvojni tim ~ 4h |
@@ -46,8 +46,8 @@
 | Sekvencijski dijagrami | D. Ceci ~ 2h| T. Heckel ~ 3h |
 | Opis ostalih zahtjeva | Ratvojni tim ~ 2h |
 | Arhitektura i dizajn sustava | T. Heckel ~ 2h | L. Oslić ~ 1h |
-| Baza podataka | S. Oužecky ~ | M. Kovačev ~ |
-| Dijagram razreda | M. Kovačev ~ |
+| Baza podataka | S. Oužecky ~ 15h| M. Kovačev ~ 15h|
+| Dijagram razreda | M. Kovačev ~ 3h|
 | Dijagram stanja | T. Heckel ~ 3h | D. Ceci ~ 3h|
 | Dijagram aktivnosti | T. Heckel ~ 4h | D. Ceci ~ 3h | L. Oslić ~ 3h |
 | Dijagram komponenti | D. Ceci ~ 1h |
