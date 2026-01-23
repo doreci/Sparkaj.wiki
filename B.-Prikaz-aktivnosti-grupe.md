@@ -38,29 +38,28 @@
 
 |Aktivnost | Uloženo vrijeme | | | | |
 |----------------------|----------|-----------|----------|------|----|
-| Upravljanje projektom | T. Heckel ~ | K. Piškorić ~ | D. Ceci ~ 36h | 
+| Upravljanje projektom | K. Piškorić ~ | D. Ceci ~ 36h | 
 | Opis projektnog zadatka | Razvojni tim ~ 3h|
-| Funkcionalni zahtjevi | Razvojni tim ~ 4h |
-| Opis pojedinih obrazaca | Razvojni tim ~ 2h |
-| Dijagram obrazaca | D. Ceci ~ 3h |
-| Sekvencijski dijagrami | D. Ceci ~ 2h|
+| Funkcionalni zahtjevi | Razvojni tim ~ 6h |
+| Opis pojedinih obrazaca | Razvojni tim ~ 4h |
+| Dijagram obrazaca | D. Ceci ~ 4h | T. Heckel ~ 2h |
+| Sekvencijski dijagrami | D. Ceci ~ 2h| T. Heckel ~ 3h |
 | Opis ostalih zahtjeva | Ratvojni tim ~ 2h |
-| Arhitektura i dizajn sustava | T. Heckel ~ | L. Oslić ~ |
+| Arhitektura i dizajn sustava | T. Heckel ~ 2h | L. Oslić ~ |
 | Baza podataka | S. Oužecky ~ | M. Kovačev ~ |
 | Dijagram razreda | M. Kovačev ~ |
-| Dijagram stanja | T. Heckel ~ | D. Ceci ~ 3h|
-| Dijagram aktivnosti | T. Heckel ~ | D. Ceci ~ | L. Oslić ~ |
+| Dijagram stanja | T. Heckel ~ 3h | D. Ceci ~ 3h|
+| Dijagram aktivnosti | T. Heckel ~ 4h | D. Ceci ~ 3h | L. Oslić ~ |
 | Dijagram komponenti | D. Ceci ~ 1h |
-| Korištene tehnologije i alati | T. Heckel ~ | L. Oslić ~ |
+| Korištene tehnologije i alati | T. Heckel ~ 1h | L. Oslić ~ |
 | Ispitivanje programskog rješenja | D. Ceci ~ 4h | L. Klanac ~ 2h |
-| Dijagram razmještaja | T. Heckel ~ | L. Oslić ~ | D. Ceci ~ 1h |
+| Dijagram razmještaja | T. Heckel ~ 1h| L. Oslić ~ | D. Ceci ~ 1h |
 | Upute za puštanje u pogon | D. Ceci ~ 1h |
-| Dnevnik sastajanja | T. Heckel ~ |
-| Zaključak i budući rad | T. Heckel ~ |
-| Popis literature | T. Heckel ~ |
-| Izradu aplikacije | Razvojni tim ~ |
+| Dnevnik sastajanja | T. Heckel ~ 2h|
+| Zaključak i budući rad | T. Heckel ~ 1h| D. Ceci ~ 1h |
+| Izrada aplikacije | Razvojni tim ~ 150h |
 | Izrada frontenda | K. Piškorić ~ | L. Klanac ~ |
-| Izrada prezentacije | T. Heckel ~ |
+| Izrada prezentacije | T. Heckel ~ 2h|
 
 
 # Dijagram pregleda promjena 
