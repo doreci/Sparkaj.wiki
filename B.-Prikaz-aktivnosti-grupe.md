@@ -36,13 +36,9 @@
 
 # Tablica aktivnosti
 
-_**Kontinuirano osvježavanje**_
-
-Napomena: Doprinose u aktivnostima treba navesti u satima po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu, možete oblikovati tablicu ili ispisati za svaku osobu.
-
-* Upravljanje projektom
-* Opis projektnog zadatka
+|----------------------|------------------|------------------|--------------------|
+|Upravljanje projektom | D. Ceci ~ 36h | 
+| Opis projektnog zadatka | Razvojni tim ~ 3h|
 * Funkcionalni zahtjevi
 * Opis pojedinih obrazaca
 * Dijagram obrazaca
