@@ -38,7 +38,7 @@
 
 |Aktivnost | Uloženo vrijeme | | | | |
 |----------------------|----------|-----------|----------|------|----|
-| Upravljanje projektom | K. Piškorić ~ | D. Ceci ~ 36h | 
+| Upravljanje projektom | K. Piškorić ~25 | D. Ceci ~ 36h | 
 | Opis projektnog zadatka | Razvojni tim ~ 3h |
 | Funkcionalni zahtjevi | Razvojni tim ~ 6h |
 | Opis pojedinih obrazaca | Razvojni tim ~ 4h |
@@ -58,7 +58,7 @@
 | Dnevnik sastajanja | T. Heckel ~ 2h|
 | Zaključak i budući rad | T. Heckel ~ 1h| D. Ceci ~ 1h |
 | Izrada aplikacije | Razvojni tim ~ 150h |
-| Izrada frontenda | K. Piškorić ~ | L. Klanac ~ 20h |
+| Izrada frontenda | K. Piškorić ~35 | L. Klanac ~ 20h |
 | Spajanje servisa | D. Ceci ~ 4h | L. Oslić ~ 4h |
 | Izrada prezentacije | T. Heckel ~ 2h |
 
