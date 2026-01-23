@@ -36,8 +36,8 @@
 
 # Tablica aktivnosti
 
-|Aktivnost | Uloženo vrijeme | | | | |
-|----------------------|----------|-----------|----------|------|----|
+|Aktivnost | Uloženo vrijeme | | | 
+|----------------------|----------|-----------|----------|
 | Upravljanje projektom | K. Piškorić ~ 25h | D. Ceci ~ 36h | 
 | Opis projektnog zadatka | Razvojni tim ~ 3h |
 | Funkcionalni zahtjevi | Razvojni tim ~ 6h |
