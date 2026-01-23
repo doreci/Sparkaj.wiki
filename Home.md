@@ -10,7 +10,7 @@
 
 # Sparkaj Wiki
 
-1. [Uvod](Uvod)
+1. [Uvod](1.--Opis-projektnog-zadatka)
 2. [Arhitektura](Arhitektura)
 3. [Backend](Backend)
 4. [Frontend](Frontend)
